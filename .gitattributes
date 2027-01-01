@@ -1,0 +1,7 @@
+*.c linguist-detectable=false
+*.h linguist-detectable=false
+*.py linguist-detectable=false
+mkfile linguist-detectable=false
+Makefile linguist-detectable=false
+*.mk linguist-detectable=false
+*.com linguist-detectable=false

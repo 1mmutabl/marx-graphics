@@ -1,0 +1,7 @@
+.idea/
+bin/
+build/
+lib/
+cmake-build-*/
+cmake-build-release/
+compile_commands.json
